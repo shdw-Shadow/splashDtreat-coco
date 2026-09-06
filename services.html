@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head> 
+<body>
+ <!.................header......................>   
+ <header class="header">
+    <a href="#"><img src="./images/logo.jpeg" alt="logo"> </a>
+      <div class="navmenu" id="navMenu">
+         <i class="bx bx-window-close" onclick="closeMenu()"></i>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">about</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+     <i class="bx bx-menu"onclick="openMenu()"></i>
+ </header>
+        
+
+         <!................. sub-header section ......................> 
+         <section class="sub-header" id="sub-header">
+          <h1><span>My </span> Services</h1>
+         </section>
+ 
+
+       <!........................... Services section...................................................>
+<Section class="Services" id="services">
+<div class="text-title">
+<h4>What I <span> Do?</span></h4>
+</div>
+<div class="services-content">
+  <div class="box">
+    <div class="icon">
+      <i class='bx bx-cake' ></i>
+    </div>
+    <h3>Custom Cakes & Cupcakes </h3>
+    <p>Delicious custom cakes and beautifully decorated cupcakes made for birthdays, weddings, anniversaries, and every special celebration.</p>
+    <a href="#" class="btn">Order a cake </a>
+  </div>
+   <div class="box">
+    <div class="icon">
+      <i class='bx bx-bowl-ho t'></i>
+    </div>
+    <h3>Small chops </h3>
+    <p>Freshly prepared small chops, perfect for parties, meetings, weddings, and every special occasion. </p>
+    <a href="#" class="btn">Order small chops</a>
+    </div>
+     <div class="box">
+    <div class="icon">
+     <i class='bx bxs-balloon'></i> 
+    </div>
+    <h3> Balloon Decorations </h3>
+    <p>Creative balloon decorations that add color, elegance, and fun to every celebration.</p>
+    <a href="#" class="btn">Make a Reservation
+    </a>
+    </div>
+</div>
+</Section>
+
+
+<section class="others" >
+  <div class="sub-text-title">
+    <h2><span>other</span>service</h2>
+  </div>
+  <div class="others-img">
+    <img src="./images/TRAINING.jpeg" alt="">
+    <span class="circle-spin"></span>
+  </div>
+  <div class="others-text">
+    <h3>Baking <span> and Decoration Training</span></h3>
+    <P>
+Learn the art of baking and cake decoration through hands-on training designed for beginners and aspiring bakers.
+<br><br>
+
+    </P>
+  </div>
+  <div>
+    <a href="#" class="btn">Enroll Now</a>
+  </div>
+</section>
+
+
+
+
+
+<!---------- footer ---------->
+<footer class="footer">
+    <div class="attribution">
+        <p>Design by <i class="bx bxs-heart"></i> Shadow</p>
+    </div>
+
+    <div class="move-up">
+        <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+    </div>
+</footer>
+
+
+<!... 25 for toggle menu....>
+
+
+<script>
+var navMenu = document.getElementById("navMenu");
+
+function openMenu(){
+    navMenu.style.right = "0";
+}
+
+function closeMenu(){
+    navMenu.style.right = "-200px";
+}
+</script> 
+
+</body>
+</html>  

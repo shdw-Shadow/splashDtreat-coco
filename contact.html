@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head> 
+<body>
+ <!.................header......................>   
+ <header class="header">
+    <a href="#"><img src="./images/logo.jpeg" alt="logo"> </a>
+      <div class="navmenu" id="navMenu">
+         <i class="bx bx-window-close" onclick="closeMenu()"></i>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">about</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+     <i class="bx bx-menu"onclick="openMenu()"></i>
+ </header>
+        
+
+         <!................. sub-header section ......................> 
+         <section class="sub-header" id="sub-header">
+          <h1>Contact <span>me!</span></h1>
+         </section>
+ 
+<!---------- contact ---------->
+<section class="map">
+ <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3957.019657318564!2d3.837202!3d7.3516886!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10398c138d050987%3A0xd82cc28658bda06a!2sYembtol%20Plaza!5e0!3m2!1sen!2sng!4v1786624287545!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</section>
+
+<section class="contact" id="contact">
+    <div class="contact-text">
+     <h4 class="dot">Ready to order a cake or book a balloon decoration?</h4> 
+       
+        <p> Reach out today and let's bring your ideas to life.</p>
+        <div class="list">
+            <li><a href="#">08082306988</a></li>
+            <li><a heref="#"> 8A Yembtol plaza elewure, Akala Express</a></li>
+            <li><a href="#">www.splashdtreat@gmail.com</a></li>
+            <li><a href="#">Splash_d_treats</a></li>
+            <li><a href="#">like, share and comment</a></li>
+        </div>
+
+        <div class="icon">
+            <a href="#"><i class="bx bxl-whatsapp"></i></a>
+          <a href="#"><i class='bx bx-mail-send' ></i></a>
+            <a href="#"><i class="bx bxl-tiktok"></i></a>
+        </div>
+    </div>
+    <div class="contact-form">
+      <form action="">
+        <input type="name" placeholder="Your Name" required >
+        <input type="mail" placeholder="Your Email" required >
+        <input type="number" placeholder="Your Mobile Number" required >
+        <textarea name="" id="" cols="35" rows="1 0" placeholder="how can i help you?"></textarea> 
+        <input type="submit" value="send message" class="submit">
+      </form>
+    </div>
+</section>
+
+       
+
+<!---------- footer ---------->
+<footer class="footer">
+    <div class="attribution">
+        <p>Design by <i class="bx bxs-heart"></i> Shadow</p>
+    </div>
+
+    <div class="move-up">
+        <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+    </div>
+</footer>
+
+
+<!... 25 for toggle menu....>
+
+
+<script>
+var navMenu = document.getElementById("navMenu");
+
+function openMenu(){
+    navMenu.style.right = "0";
+}
+
+function closeMenu(){
+    navMenu.style.right = "-200px";
+}
+</script> 
+
+</body>
+</html>  
