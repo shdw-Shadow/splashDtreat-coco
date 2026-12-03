@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
 
 *{
     padding: 0;
@@ -109,7 +110,8 @@ span{
     margin-right: 15;
     padding: 0 15px;
     line-height: 32px;
-    font-size: 20px;
+    font-size: 40px;
+    font-family: 'Pinyon Script', cursive; 
     font-weight: 500;
     border-radius: 5px;
     background-color: var(--main-color);
@@ -117,16 +119,19 @@ span{
 }
 .second{
      display: inline-block;
-     font-size: 20px;
+     font-family: 'Story Script', cursive;
+     font-size: 35px;
     font-weight: 500;
     color: var(--text-color-two);
 }
+
 .home-content {
 margin-top: 150px;
 }
 .home-content h1{
     font-size: var(--bg-font);
     font-weight: 700;
+    font-family:'Story Script', cursive;
     color: var(--text-color-one);
     line-height: 1.1;
     margin: 0 0 8px;
@@ -146,6 +151,9 @@ line-height: 1.1;
     margin-bottom: 40px;
 }
 
+.home-content h1 span{
+    font-family: 'Dancing Script', cursive;
+}
 .button{
     display: inline-block;
     align-items: center;
@@ -207,6 +215,7 @@ transform: scale(0.9);
 }
 .text-title{
     text-align: center;
+    margin-top: 5rem;
 }
 .text-title{
     font-size: var(--h2-font);
@@ -496,7 +505,7 @@ transform: scale(0.9);
         font-size: 30px;
         cursor: pointer;
     }
-}
+
 
 .navmenu{
     position: fixed;
@@ -525,6 +534,7 @@ transform: scale(0.9);
     font-size: 20px;
     transition: all .45s ease; 
     color: var(--text-color-one);
+}
 }
 
 /*****************************  WEB PAGES******************************/
