@@ -61,9 +61,16 @@ export default async (request) => {
                 .eq("is_available", true)
                 .single();
 
-            if (error || !product) {
-                throw new Error("A selected product is unavailable.");
-            }
+           if (error || !product) {
+    console.error("PRODUCT LOOKUP FAILED:", {
+        requestedProductId: item.id,
+        errorCode: error?.code,
+        errorMessage: error?.message,
+        errorDetails: error?.details
+    });
+
+    throw new Error("A selected product is unavailable.");
+}
 
             const price = Number(product.price);
             const subtotal = price * quantity;
