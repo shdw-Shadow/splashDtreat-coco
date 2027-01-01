@@ -319,3 +319,9 @@ document.getElementById("checkout-form")
         }
 
     });
+    // ==============================
+// LOAD PRODUCTS WHEN PAGE OPENS
+// ==============================
+
+loadProducts();
+displayCart();
